@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ADITHYA-37/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ADITHYA-37/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ADITHYA-37/Leetcode/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/ADITHYA-37/Leetcode/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/ADITHYA-37/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ADITHYA-37/Leetcode/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/ADITHYA-37/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ADITHYA-37/Leetcode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/ADITHYA-37/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ADITHYA-37/Leetcode/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/ADITHYA-37/Leetcode/tree/master/0036-valid-sudoku) |
 | [0128-longest-consecutive-sequence](https://github.com/ADITHYA-37/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/ADITHYA-37/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/ADITHYA-37/Leetcode/tree/master/0169-majority-element) |
@@ -335,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ADITHYA-37/Leetcode/tree/master/0075-sort-colors) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/ADITHYA-37/Leetcode/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
