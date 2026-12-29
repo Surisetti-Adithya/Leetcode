@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ADITHYA-37/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ADITHYA-37/Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/ADITHYA-37/Leetcode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/ADITHYA-37/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/ADITHYA-37/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ADITHYA-37/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0357-count-numbers-with-unique-digits](https://github.com/ADITHYA-37/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
@@ -366,4 +368,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/ADITHYA-37/Leetcode/tree/master/0036-valid-sudoku) |
 | [1672-richest-customer-wealth](https://github.com/ADITHYA-37/Leetcode/tree/master/1672-richest-customer-wealth) |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
