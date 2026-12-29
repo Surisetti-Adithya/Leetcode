@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/ADITHYA-37/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/ADITHYA-37/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/ADITHYA-37/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ADITHYA-37/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/ADITHYA-37/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ADITHYA-37/Leetcode/tree/master/0231-power-of-two) |
@@ -310,12 +311,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ADITHYA-37/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0357-count-numbers-with-unique-digits](https://github.com/ADITHYA-37/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0509-fibonacci-number](https://github.com/ADITHYA-37/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Surisetti-Adithya/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/ADITHYA-37/Leetcode/tree/master/0509-fibonacci-number) |
 ## Enumeration
 | Problem Name | Difficulty |
