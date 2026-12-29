@@ -1,16 +1,10 @@
 class NumArray:
 
-    def __init__(self, n: list[int]):
-        self.n = n
+    def __init__(self, a: list[int]):
+        self.p = [0]
+
+        for i in a:
+            self.p.append(self.p[-1] + i)
 
     def sumRange(self, l: int, r: int) -> int:
-        s=0
-        while l<=r:
-            s += self.n[l]
-            l+=1
-        return s
-
-
-# Your NumArray object will be instantiated and called as such:
-# obj = NumArray(nums)
-# param_1 = obj.sumRange(left,right)
+        return self.p[r+1] - self.p[l]
