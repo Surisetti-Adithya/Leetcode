@@ -11,4 +11,7 @@ class Solution:
                 a[k] = b[j]
                 j-=1
             k-=1
-        a[:j+1] = b[:j+1]
+        while j >= 0:
+            a[k] = b[j]
+            j -= 1
+            k -= 1
